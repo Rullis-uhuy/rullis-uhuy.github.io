@@ -6,6 +6,7 @@
   - index.html : isi website (file ini)
   - style.css  : tampilan; warna ada di bagian "1. WARNA"
   - script.js  : garis oranye, mode gelap/terang, menu HP
+  - animasi.js : gulir halus dan animasi (GSAP, Lenis, Motion)
   - foto.jpg   : foto profil; timpa dengan foto baru bernama sama
   Proyek kedua dan ketiga masih ada di file ini tetapi disembunyikan.
   Cari kata "ISI:", lengkapi datanya, lalu hapus class "kosong" pada kartunya.
@@ -28,6 +29,14 @@
 <script src="script.js"></script>
 
 <link rel="stylesheet" href="style.css">
+
+<!-- Pustaka animasi: GSAP, Lenis, Motion. animasi.js harus paling akhir. -->
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js" integrity="sha256-PRvqN0qxtwPMXEEFNY7sY8RGXv3Fc5MdwRbjSgoZDBs=" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/ScrollTrigger.min.js" integrity="sha256-tbs2BmH0ePD/b/oRUA2M5eK2qvb3KII3zco6rJVIA1o=" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/SplitText.min.js" integrity="sha256-eymaayazb9XOHAcS8x1tJfmPmphgd4wtOnjOj4gPLt8=" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/lenis@1.3.29/dist/lenis.min.js" integrity="sha256-Fe0sryRJ872WSTtuf7pTGy5Kz5M598C4aqVdKrw9g84=" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/motion@14.14.0/dist/motion.js" integrity="sha256-Uhz++JEP3Zl0Y+qYgdS3kOAXMx49L3nAKt/E1f4fLK4=" crossorigin="anonymous"></script>
+<script defer src="animasi.js"></script>
 </head>
 <body>
 
@@ -63,7 +72,7 @@
 <main>
 <!-- ==================== HERO ==================== -->
 <section class="hero" id="beranda">
-  <svg class="alur" data-alur="hero" viewBox="0 0 1440 700" preserveAspectRatio="none" aria-hidden="true"></svg>
+  <canvas class="alur" data-alur="hero" aria-hidden="true"></canvas>
   <div class="isi">
     <div>
       <h1>Muhammad Khairul Mukhlis Farhan</h1>
@@ -214,7 +223,7 @@
       <!-- Proyek 1 (data dari README GitHub) -->
       <article class="kartu unggulan">
         <div class="layar" id="layarDompetku">
-          <svg class="alur" data-alur="kartu" viewBox="0 0 1440 700" preserveAspectRatio="none" aria-hidden="true"></svg>
+          <canvas class="alur" data-alur="kartu" aria-hidden="true"></canvas>
           <img class="hp" src="https://raw.githubusercontent.com/Rullis-uhuy/Dompet-ku/HEAD/screenshots/02-filter-tanggal.png" alt="Filter rentang tanggal Dompetku">
           <img class="hp" src="https://raw.githubusercontent.com/Rullis-uhuy/Dompet-ku/HEAD/screenshots/03-koreksi.png" alt="Koreksi jenis transaksi Dompetku">
           <img class="hp" src="https://raw.githubusercontent.com/Rullis-uhuy/Dompet-ku/HEAD/screenshots/01-beranda.png" alt="Beranda dan ringkasan Dompetku">
@@ -257,7 +266,7 @@
 
 <!-- ==================== KONTAK ==================== -->
 <section class="bagian kontak" id="kontak">
-  <svg class="alur" data-alur="kontak" viewBox="0 0 1440 700" preserveAspectRatio="none" aria-hidden="true"></svg>
+  <canvas class="alur" data-alur="kontak" aria-hidden="true"></canvas>
   <div class="isi">
     <h2>Hubungi saya</h2>
     <p class="ajakan">Untuk peluang kerja, proyek, atau diskusi, pilih kanal yang paling nyaman.</p>
